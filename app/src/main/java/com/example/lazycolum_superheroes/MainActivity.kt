@@ -174,3 +174,8 @@ fun ZonaCentral(modificador: Modifier= Modifier, heroes:List<SuperHeroe>, borrar
 
     }
 }
+
+/*Cambiar que a la hora de borrar cuando esta seleccionado, se borre pero quite la seleccion
+Lo que pone en el pdf
+Poner el icono de favoritos y lista de favoritos, sin hacer la pantalla de favortios
+ */
